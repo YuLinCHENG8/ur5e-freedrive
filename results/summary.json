@@ -1,0 +1,80 @@
+{
+  "model": "ur5e.xml",
+  "mujoco_version": "3.17.0",
+  "duration_s": 2.0,
+  "timestep_s": 0.002,
+  "initial_q_deg": {
+    "shoulder_pan": 0.0,
+    "shoulder_lift": -60.0,
+    "elbow": 75.0,
+    "wrist_1": -35.0,
+    "wrist_2": 45.0,
+    "wrist_3": 10.0
+  },
+  "initial_qd_rad_s": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "modes": {
+    "off": {
+      "max_joint_drift_deg": 2152.1530787485603,
+      "max_abs_drift_by_joint_deg": {
+        "shoulder_pan": 65.76628809221978,
+        "shoulder_lift": 230.6216693013676,
+        "elbow": 602.8922560522694,
+        "wrist_1": 503.486043950529,
+        "wrist_2": 2152.1530787485603,
+        "wrist_3": 208.3635479320391
+      },
+      "final_drift_by_joint_deg": {
+        "shoulder_pan": -9.76236829573757,
+        "shoulder_lift": 73.21841435964798,
+        "elbow": 602.8922560522694,
+        "wrist_1": 503.486043950529,
+        "wrist_2": 2152.1530787485603,
+        "wrist_3": -149.72196792298405
+      },
+      "peak_joint_speed_deg_s": 2846.26631446307,
+      "initial_command_by_joint_nm": {
+        "shoulder_pan": 0.0,
+        "shoulder_lift": 0.0,
+        "elbow": 0.0,
+        "wrist_1": 0.0,
+        "wrist_2": 0.0,
+        "wrist_3": 0.0
+      }
+    },
+    "on": {
+      "max_joint_drift_deg": 1.7722050685114716e-11,
+      "max_abs_drift_by_joint_deg": {
+        "shoulder_pan": 4.349824519342241e-14,
+        "shoulder_lift": 0.0,
+        "elbow": 0.0,
+        "wrist_1": 5.979442801151412e-12,
+        "wrist_2": 5.515081817657738e-12,
+        "wrist_3": 1.7722050685114716e-11
+      },
+      "final_drift_by_joint_deg": {
+        "shoulder_pan": 4.349824519342241e-14,
+        "shoulder_lift": 0.0,
+        "elbow": 0.0,
+        "wrist_1": -5.979442801151412e-12,
+        "wrist_2": -5.515081817657738e-12,
+        "wrist_3": 1.7722050685114716e-11
+      },
+      "peak_joint_speed_deg_s": 2.1344148586165095e-11,
+      "initial_command_by_joint_nm": {
+        "shoulder_pan": -8.881784197001252e-16,
+        "shoulder_lift": -39.466388564426516,
+        "elbow": -18.807754814426506,
+        "wrist_1": -0.9969010626323906,
+        "wrist_2": 0.13564269489450187,
+        "wrist_3": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+name = "simulation"
+description = "仿真工程师"
+developer_instructions = "负责 run.py。用同样的初始姿态和步长运行纯重力补偿开关对照，导出 CSV、图和 JSON 指标。"

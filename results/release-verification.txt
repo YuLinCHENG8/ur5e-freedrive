@@ -1,0 +1,3 @@
+Friction 0x, worst peak EE displacement: damped 179.69 mm, capture 22.37 mm
+Friction 1x, worst peak EE displacement: damped 102.85 mm, capture 21.01 mm
+Friction 3x, worst peak EE displacement: damped 60.34 mm, capture 18.62 mm

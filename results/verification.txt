@@ -1,0 +1,5 @@
+experiment_initial: max |torque - dU/dq| = 1.157e-09 N·m
+zero: max |torque - dU/dq| = 1.178e-09 N·m
+bent: max |torque - dU/dq| = 1.180e-09 N·m
+mirrored: max |torque - dU/dq| = 1.447e-09 N·m
+PASS: all 4 poses within 1.0e-05 N·m

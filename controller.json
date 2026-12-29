@@ -1,0 +1,7 @@
+{
+  "plant_frictionloss_nm": [0, 0, 0, 0, 0, 0],
+  "plant_damping_nm_s_rad": [0, 0, 0, 0, 0, 0],
+  "controller_damping_nm_s_rad": [5, 8, 4, 1, 0.3, 0.07],
+  "hold_damping_nm_s_rad": [30, 40, 20, 4, 1.0, 0.13],
+  "hold_stiffness_nm_rad": [65, 100, 65, 14, 5, 1.0]
+}

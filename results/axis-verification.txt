@@ -1,0 +1,12 @@
+BASE X: allowed 27.27 mm, blocked 0.00 mm / 0.00 deg, GUIDE=True
+BASE Y: allowed 44.17 mm, blocked 0.00 mm / 0.00 deg, GUIDE=True
+BASE Z: allowed 50.24 mm, blocked 0.00 mm / 0.00 deg, GUIDE=True
+BASE RX: allowed 35.72 deg, blocked 0.00 mm / 0.01 deg, GUIDE=True
+BASE RY: allowed 8.59 deg, blocked 0.00 mm / 0.00 deg, GUIDE=True
+BASE RZ: allowed 19.69 deg, blocked 0.00 mm / 0.00 deg, GUIDE=True
+TOOL X: allowed 48.58 mm, blocked 0.00 mm / 0.00 deg, GUIDE=True
+TOOL Y: allowed 54.77 mm, blocked 0.00 mm / 0.00 deg, GUIDE=True
+TOOL Z: allowed 27.30 mm, blocked 0.00 mm / 0.00 deg, GUIDE=True
+TOOL RX: allowed 2.92 deg, blocked 0.00 mm / 0.00 deg, GUIDE=True
+TOOL RY: allowed 13.74 deg, blocked 0.00 mm / 0.00 deg, GUIDE=True
+TOOL RZ: allowed 88.54 deg, blocked 0.00 mm / 0.00 deg, GUIDE=True

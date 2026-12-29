@@ -1,0 +1,4 @@
+Friction scale 0: worst residual speed at 4 s = 1.853e-03 rad/s
+Friction scale 1: worst residual speed at 4 s = 2.723e-11 rad/s
+Friction scale 3: worst residual speed at 4 s = 1.052e-09 rad/s
+Holding, +5% wrist mass/inertia: final max error = 0.537 deg
